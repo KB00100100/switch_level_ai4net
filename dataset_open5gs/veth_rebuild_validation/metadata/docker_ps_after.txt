@@ -1,0 +1,18 @@
+NAMES     IMAGE                    STATUS          NETWORKS
+nr_ue     docker_ueransim          Up 36 seconds   docker_open5gs_default
+nr_gnb    docker_ueransim          Up 40 seconds   docker_open5gs_default
+upf       docker_open5gs           Up 49 seconds   docker_open5gs_default
+smf       docker_open5gs           Up 49 seconds   docker_open5gs_default
+amf       docker_open5gs           Up 49 seconds   docker_open5gs_default
+ausf      docker_open5gs           Up 50 seconds   docker_open5gs_default
+nssf      docker_open5gs           Up 50 seconds   docker_open5gs_default
+pcf       docker_open5gs           Up 50 seconds   docker_open5gs_default
+udr       docker_open5gs           Up 50 seconds   docker_open5gs_default
+bsf       docker_open5gs           Up 50 seconds   docker_open5gs_default
+udm       docker_open5gs           Up 50 seconds   docker_open5gs_default
+webui     docker_open5gs           Up 50 seconds   docker_open5gs_default
+scp       docker_open5gs           Up 51 seconds   docker_open5gs_default
+nrf       docker_open5gs           Up 51 seconds   docker_open5gs_default
+mongo     mongo:6.0                Up 51 seconds   docker_open5gs_default
+grafana   grafana/grafana:11.3.0   Up 51 seconds   docker_open5gs_default
+metrics   docker_metrics           Up 51 seconds   docker_open5gs_default

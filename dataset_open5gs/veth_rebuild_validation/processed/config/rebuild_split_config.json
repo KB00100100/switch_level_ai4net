@@ -1,0 +1,5 @@
+{
+  "seed": 42,
+  "test_source": "veth_rebuild_validation/raw",
+  "train_source": "dataset_open5gs/raw run_005..run_124"
+}

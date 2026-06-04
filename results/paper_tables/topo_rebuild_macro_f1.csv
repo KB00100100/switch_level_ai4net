@@ -1,0 +1,5 @@
+model,rebuilt_name_order_pi,random_permutation_pi
+StateImg-RF,0.1949,0.5806
+RawSeq-GRU,0.0928,0.2855
+StateImg-CNN,0.8843,0.8907
+PSG-Net,0.9637,0.9637

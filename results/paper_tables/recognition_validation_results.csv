@@ -1,0 +1,5 @@
+model,reorder,accuracy,balanced_accuracy,macro_f1,weighted_f1
+StateImg-RF,none,0.9944,0.9954,0.9941,0.9945
+RawSeq-GRU,none,0.9917,0.9905,0.9892,0.9917
+StateImg-CNN,none,0.9213,0.9247,0.914,0.9226
+PSG-Net,Pi*,0.9921,0.9912,0.9925,0.992

@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "normal",
+    "pfcp_flood",
+    "registration_flood",
+    "deregistration_flood"
+  ],
+  "sampling_interval_sec": 1,
+  "stride_sec": 5,
+  "window_sec": 30
+}

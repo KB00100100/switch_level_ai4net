@@ -1,0 +1,17 @@
+model,permutation_mode,reordering,accuracy,balanced_accuracy,macro_f1,weighted_f1,drop_macro_f1
+RawSeq-GRU,original_order,none,0.991667,0.990499,0.989237,0.991689,0.000000
+StateImg-RF,original_order,none,0.994444,0.995396,0.994118,0.994454,0.000000
+StateImg-CNN,original_order,none,0.921296,0.924685,0.913973,0.922617,0.000000
+TSG-Net-Pi,original_order,pi_star,0.838889,0.796410,0.805053,0.831072,0.000000
+RawSeq-GRU,fixed_random_permutation,none,0.525926,0.541960,0.488347,0.521422,0.500889
+StateImg-RF,fixed_random_permutation,none,0.403704,0.394821,0.302748,0.392644,0.691370
+StateImg-CNN,fixed_random_permutation,none,0.172222,0.250000,0.073460,0.050606,0.840513
+TSG-Net-Pi,fixed_random_permutation,pi_star,0.172222,0.250000,0.073460,0.050606,0.731594
+RawSeq-GRU,unseen_random_permutation,none,0.525926,0.541960,0.488347,0.521422,0.500889
+StateImg-RF,unseen_random_permutation,none,0.482407,0.483114,0.433369,0.490880,0.560749
+StateImg-CNN,unseen_random_permutation,none,0.172222,0.250000,0.073460,0.050606,0.840513
+TSG-Net-Pi,unseen_random_permutation,pi_star,0.172222,0.250000,0.073460,0.050606,0.731594
+RawSeq-GRU,random_permutation_pi_reorder,pi_star,0.525926,0.541960,0.488347,0.521422,0.500889
+StateImg-RF,random_permutation_pi_reorder,pi_star,0.994444,0.995396,0.994118,0.994454,0.000000
+StateImg-CNN,random_permutation_pi_reorder,pi_star,0.172222,0.250000,0.073460,0.050606,0.840513
+TSG-Net-Pi,random_permutation_pi_reorder,pi_star,0.172222,0.250000,0.073460,0.050606,0.731594

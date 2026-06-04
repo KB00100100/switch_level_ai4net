@@ -1,0 +1,21 @@
+model,order_mode,reordering,uses_nf_name_alignment,accuracy,balanced_accuracy,macro_f1,weighted_f1,drop_macro_f1,notes
+StateImg-RF,known_nf_order,none,true,0.996032,0.996914,0.996273,0.996037,0.000000,nf_name/container_name aligned to training coordinate order
+RawSeq-GRU,known_nf_order,none,true,1.000000,1.000000,1.000000,1.000000,0.000000,nf_name/container_name aligned to training coordinate order
+StateImg-CNN,known_nf_order,none,true,0.936508,0.941520,0.936241,0.936711,0.000000,nf_name/container_name aligned to training coordinate order
+TSG-Net-Pi,known_nf_order,none,true,0.992063,0.991228,0.992487,0.992041,0.000000,nf_name/container_name aligned to training coordinate order
+StateImg-RF,raw_veth_name_order,none,false,0.250000,0.269818,0.159106,0.154900,0.837167,test interfaces sorted by after-rebuild veth_name string; nf alignment not used
+RawSeq-GRU,raw_veth_name_order,none,false,0.226190,0.250000,0.092834,0.083993,0.907166,test interfaces sorted by after-rebuild veth_name string; nf alignment not used
+StateImg-CNN,raw_veth_name_order,none,false,0.964286,0.960526,0.960772,0.963923,-0.024531,test interfaces sorted by after-rebuild veth_name string; nf alignment not used
+TSG-Net-Pi,raw_veth_name_order,none,false,0.896825,0.913255,0.902785,0.896725,0.089702,test interfaces sorted by after-rebuild veth_name string; nf alignment not used
+StateImg-RF,random_order,none,false,0.507937,0.509422,0.457665,0.474547,0.538608,test interfaces randomly permuted with seed=42; no Pi* recovery
+RawSeq-GRU,random_order,none,false,0.329365,0.338044,0.285507,0.296034,0.714493,test interfaces randomly permuted with seed=42; no Pi* recovery
+StateImg-CNN,random_order,none,false,0.837302,0.846166,0.832489,0.833336,0.103752,test interfaces randomly permuted with seed=42; no Pi* recovery
+TSG-Net-Pi,random_order,none,false,0.829365,0.838694,0.825487,0.827352,0.167000,test interfaces randomly permuted with seed=42; no Pi* recovery
+StateImg-RF,raw_veth_order_plus_pi_star,pi_star,false,0.293651,0.305068,0.194919,0.206117,0.801354,first sort by after-rebuild veth_name; estimate Pi* in that veth-sorted coordinate; apply that Pi*
+RawSeq-GRU,raw_veth_order_plus_pi_star,pi_star,false,0.226190,0.250000,0.092834,0.083993,0.907166,first sort by after-rebuild veth_name; estimate Pi* in that veth-sorted coordinate; apply that Pi*
+StateImg-CNN,raw_veth_order_plus_pi_star,pi_star,false,0.892857,0.888077,0.884295,0.891698,0.051945,first sort by after-rebuild veth_name; estimate Pi* in that veth-sorted coordinate; apply that Pi*
+TSG-Net-Pi,raw_veth_order_plus_pi_star,pi_star,false,0.964286,0.965724,0.963721,0.964182,0.028766,first sort by after-rebuild veth_name; estimate Pi* in that veth-sorted coordinate; apply that Pi*
+StateImg-RF,random_order_plus_pi_star,pi_star,false,0.678571,0.646036,0.580590,0.594560,0.415683,first randomly permute interfaces; estimate Pi* in randomized coordinate; apply Pi* indices in randomized coordinate
+RawSeq-GRU,random_order_plus_pi_star,pi_star,false,0.329365,0.338044,0.285507,0.296034,0.714493,first randomly permute interfaces; estimate Pi* in randomized coordinate; apply Pi* indices in randomized coordinate
+StateImg-CNN,random_order_plus_pi_star,pi_star,false,0.896825,0.895062,0.890657,0.895612,0.045583,first randomly permute interfaces; estimate Pi* in randomized coordinate; apply Pi* indices in randomized coordinate
+TSG-Net-Pi,random_order_plus_pi_star,pi_star,false,0.964286,0.965724,0.963721,0.964182,0.028766,first randomly permute interfaces; estimate Pi* in randomized coordinate; apply Pi* indices in randomized coordinate

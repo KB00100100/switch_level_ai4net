@@ -1,0 +1,5 @@
+method,model,reordering,local_consistency,accuracy,balanced_accuracy,macro_f1,weighted_f1,mean_delay_sec,p95_delay_sec,inference_ms_per_window
+StateImg-CNN,StateImg-CNN,none,0.686231,0.921296,0.924685,0.913973,0.922617,35.944500,39.250850,0.168740
+StateImg-CNN-Pi,StateImg-CNN-Pi,pi_star,0.833285,0.964815,0.948925,0.951019,0.964479,34.000056,34.000150,0.162506
+TSG-Net,TSG-Net,none,0.686231,0.637037,0.512050,0.459455,0.537019,35.666722,38.500150,0.283355
+TSG-Net-Pi,TSG-Net-Pi,pi_star,0.833285,0.838889,0.796410,0.805053,0.831072,39.555611,71.250000,0.279189

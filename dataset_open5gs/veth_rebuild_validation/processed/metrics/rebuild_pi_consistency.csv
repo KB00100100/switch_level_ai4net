@@ -1,0 +1,4 @@
+pi_source,local_consistency,macro_f1_cnn,macro_f1_tsgnet,notes
+none,0.685023,0.950226,0.918960,"old train, rebuild test"
+old_pi_star,0.832889,0.970316,0.811977,"old train, rebuild test"
+rebuild_pi_star,0.834502,0.974694,0.820060,"old train, rebuild test"

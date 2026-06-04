@@ -1,0 +1,4 @@
+method,run_scope,history_window_sec,local_consistency_mean,local_consistency_std
+no_reorder,train,300,0.685550,0.000000
+auto_reorder_pi_star,train,300,0.832729,0.000000
+random_reorder,train,300,0.644616,0.024658

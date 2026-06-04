@@ -1,0 +1,167 @@
+[
+    {
+        "Name": "docker_open5gs_default",
+        "Id": "a627f5bb72be2b7fb83da226f59f6e33e526ae72b63790be70cf21110c87356e",
+        "Created": "2026-04-29T03:07:42.229079305Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.22.0.0/24",
+                    "IPRange": "",
+                    "Gateway": "172.22.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "e68927fe213bbbf12abe8be3dc0c4ea2c0d53d4e4bdfc3475eb7949708bc0680",
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "docker_open5gs",
+            "com.docker.compose.version": "2.40.3"
+        },
+        "Containers": {
+            "1d1038a790855b2ebc5d4efb61f9616cc7eb4543df8744ba978610735a62c2aa": {
+                "Name": "nssf",
+                "EndpointID": "26ed4ec00da459edac26290c5849c59a61e2e04ac9686e6025b579b936a63ead",
+                "MacAddress": "76:7c:60:d0:fb:b8",
+                "IPv4Address": "172.22.0.28/24",
+                "IPv6Address": ""
+            },
+            "1f47f221dc1595e73102ef2161a0088de4ad12f575fdc15b27b861a6ba5b5b6d": {
+                "Name": "scp",
+                "EndpointID": "940727d81d56495beeda0dac83014d5ba289bf6d03d01d5cfb853a0ef4f07259",
+                "MacAddress": "4a:2f:78:e2:37:f2",
+                "IPv4Address": "172.22.0.35/24",
+                "IPv6Address": ""
+            },
+            "2c290e0e2edcd5971556512ec114c82a477a2b34242c92c223cb5c1b1aad4463": {
+                "Name": "udm",
+                "EndpointID": "7b63d7049478005a1eab33a3353aeebb32f4af4be2e78a8c66e46458ecc7bf81",
+                "MacAddress": "0e:88:a7:dc:43:1c",
+                "IPv4Address": "172.22.0.13/24",
+                "IPv6Address": ""
+            },
+            "36c68ccca4a9ed4aeb8e11849a87d689cf70b42c8e6e546cc11ac11295eee3f2": {
+                "Name": "amf",
+                "EndpointID": "1639d63708accf772e10999ab44d76d7337fe8503194ff25df6b4b67e02c1dbc",
+                "MacAddress": "6a:36:72:17:20:b1",
+                "IPv4Address": "172.22.0.10/24",
+                "IPv6Address": ""
+            },
+            "3727bffa827debed56e64076024cd08f572dac76e029d62bc092b0c5110731c9": {
+                "Name": "udr",
+                "EndpointID": "535dc4c6cdfba76dc72d9bdacfb4a47b68842417e4660cc83792bede3c403180",
+                "MacAddress": "fa:b1:01:39:2d:66",
+                "IPv4Address": "172.22.0.14/24",
+                "IPv6Address": ""
+            },
+            "680f5249302a22a9a76eb68bee0bd9629b30abfe9a9d42354a836c28039a24fa": {
+                "Name": "nrf",
+                "EndpointID": "c3626f9fdffb5815ab21643170336c0188b310475fa84cde4d664d365a982ccb",
+                "MacAddress": "f6:e8:5a:82:1b:d1",
+                "IPv4Address": "172.22.0.12/24",
+                "IPv6Address": ""
+            },
+            "8d4dee5501bd2296174ae8d123f870bd7320cef0e90b424e49961ba43799e83d": {
+                "Name": "metrics",
+                "EndpointID": "eacdb46c9472b29a7e98abbeeb15306605640473cd5e8028575bdf50bfe1d021",
+                "MacAddress": "a6:cb:de:c7:bc:20",
+                "IPv4Address": "172.22.0.36/24",
+                "IPv6Address": ""
+            },
+            "9395df014c6883786b5bdfabd53766069cfbb88ef1c28cfbd95a6e04494c6e58": {
+                "Name": "nr_gnb",
+                "EndpointID": "77c7fbd8d4c16b0b59ada718c2d666a3dbae9c16e060ba64825b02d729c32c8b",
+                "MacAddress": "52:08:66:a5:13:1e",
+                "IPv4Address": "172.22.0.23/24",
+                "IPv6Address": ""
+            },
+            "95b5dfce2c7ec28d7808afb4addb4cf861a46d88b6d2122ece99b2680add9dd5": {
+                "Name": "ausf",
+                "EndpointID": "ba5dee5dc1cc97bf24c145fdeda13e51a4e0463d3f41da893e6931cef3551d6b",
+                "MacAddress": "86:a5:4e:fb:4e:0e",
+                "IPv4Address": "172.22.0.11/24",
+                "IPv6Address": ""
+            },
+            "a0710a72d6868b7e6d1e103c44eddbf972ef49bef9360eee0b14b68bd9e489bc": {
+                "Name": "grafana",
+                "EndpointID": "3962d7786b02d4cd8ee32b86ac19c621cc7c0feb5487a67ced12507ddc18d6b2",
+                "MacAddress": "1e:00:3f:76:f7:38",
+                "IPv4Address": "172.22.0.39/24",
+                "IPv6Address": ""
+            },
+            "adb80bf2298d219325ba6e5940c0a0999eff957f83d4f32b78bd0311f7872526": {
+                "Name": "bsf",
+                "EndpointID": "2b14fea233659757d7ab7e337c8b47c8099febca36c4a8d26919bd5ef38277b4",
+                "MacAddress": "c6:79:ff:92:cc:ed",
+                "IPv4Address": "172.22.0.29/24",
+                "IPv6Address": ""
+            },
+            "bd25abae3fdc15b1f0157931b3857a7f3f3f25ea3fcfd49d0fa7535ec6fc2945": {
+                "Name": "pcf",
+                "EndpointID": "ef31067c02347a1c2738f855316a6c791d9270030e97136fbb831363eede9a4c",
+                "MacAddress": "4a:c6:2d:88:ae:07",
+                "IPv4Address": "172.22.0.27/24",
+                "IPv6Address": ""
+            },
+            "c28d48f72aba1ff253913849da0eee2872d56091e35ace17c981f6b59c47e441": {
+                "Name": "smf",
+                "EndpointID": "f5b2458f1d658cfae5b51a2e70ad9531f0657ecbcaf8952cf2d6bd62f719bc45",
+                "MacAddress": "c6:e1:9b:b7:3a:04",
+                "IPv4Address": "172.22.0.7/24",
+                "IPv6Address": ""
+            },
+            "c333d458806f8bc234453890acf2812dcd684899b5c19f0a3a218beec18cec56": {
+                "Name": "mongo",
+                "EndpointID": "0d630862c5dfd50bc3dcb5dba7c35ed14b51a2afe3533cdcbe381af4e97de8b3",
+                "MacAddress": "f6:d8:41:a9:0b:b8",
+                "IPv4Address": "172.22.0.2/24",
+                "IPv6Address": ""
+            },
+            "d3442f92f6c87dda26aecf43ff649432048e1bf6adb28c2aa7af48077fe16914": {
+                "Name": "webui",
+                "EndpointID": "b6f5218b438be36ef3d180f07b99858d9bb9b839536041b0afefdc7fe487d96c",
+                "MacAddress": "4e:46:50:d1:b1:af",
+                "IPv4Address": "172.22.0.26/24",
+                "IPv6Address": ""
+            },
+            "f17c019f239392175b06797730754118b8bae2840de10f9a584f1be09f9edc7a": {
+                "Name": "nr_ue",
+                "EndpointID": "cf5bdb389f8c8c322581d516bb095068102a43591d0f6864e648f66412148eab",
+                "MacAddress": "6e:6e:f1:a8:a3:fc",
+                "IPv4Address": "172.22.0.24/24",
+                "IPv6Address": ""
+            },
+            "f377fb00c0121bf27b0d1f64f0bbfc2c7220e197ef4cab4ea00ea70eb3286e49": {
+                "Name": "upf",
+                "EndpointID": "b670c5e20f1667a3f6a22ff3eb01945c7d1f67d0711d42b8ef5424692263a2d3",
+                "MacAddress": "4a:d4:9c:bd:08:e2",
+                "IPv4Address": "172.22.0.8/24",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.22.0.0/24": {
+                        "IPsInUse": 20,
+                        "DynamicIPsAvailable": 236
+                    }
+                }
+            }
+        }
+    }
+]

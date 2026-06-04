@@ -1,0 +1,6 @@
+split,runs,rows
+formal_pool,120,530400
+normal,30,132600
+pfcp_flood,30,132600
+registration_flood,30,132600
+deregistration_flood,30,132600

@@ -1,0 +1,5 @@
+model,latency_ms_per_window,model_size_mb
+StateImg-RF,0.17,4.466
+RawSeq-GRU,0.032,0.112
+StateImg-CNN,0.065,0.021
+PSG-Net,0.342,0.082

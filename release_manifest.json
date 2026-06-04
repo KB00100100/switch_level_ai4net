@@ -1,0 +1,10 @@
+{
+  "formal_rows": 530400,
+  "formal_runs": 120,
+  "normal": 132600,
+  "pfcp_flood": 132600,
+  "registration_flood": 132600,
+  "deregistration_flood": 132600,
+  "rebuild_rows": 36720,
+  "rebuild_runs": 12
+}

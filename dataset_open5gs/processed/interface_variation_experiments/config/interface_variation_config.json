@@ -1,0 +1,6 @@
+{
+  "num_interfaces_train": 17,
+  "seed": 42,
+  "test_source": "veth_rebuild_validation/raw",
+  "train_source": "raw/run_005..run_124"
+}

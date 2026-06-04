@@ -1,0 +1,9 @@
+model,input_channels,accuracy,balanced_accuracy,macro_f1
+RandomForest Pi*,R,0.987879,0.989020,0.986749
+RandomForest Pi*,G,0.946970,0.934142,0.945064
+RandomForest Pi*,B,0.186364,0.250000,0.078544
+RandomForest Pi*,R+G,0.989394,0.991053,0.988805
+RandomForest Pi*,R+B,0.987121,0.988591,0.986066
+RandomForest Pi*,G+B,0.944697,0.931680,0.941471
+RandomForest Pi*,R+G+B,0.990152,0.991482,0.989510
+RandomForest,raw_delta_baseline,0.988636,0.990623,0.988144

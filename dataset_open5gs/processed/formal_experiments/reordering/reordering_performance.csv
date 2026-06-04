@@ -1,0 +1,5 @@
+method,model,window_sec,accuracy,balanced_accuracy,macro_f1,weighted_f1,mean_delay_sec,p95_delay_sec,false_alarm_runs
+no_reorder,RandomForest,30,0.988636,0.990036,0.987807,0.988708,34.000000,34.000000,0
+auto_reorder_pi_star,RandomForest,30,0.990152,0.991482,0.989800,0.990198,34.000000,34.000000,0
+random_reorder_mean,RandomForest,30,0.987121,0.988063,0.985919,0.987191,,,
+random_reorder_std,RandomForest,30,0.001824,0.002281,0.002342,0.001812,,,

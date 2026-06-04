@@ -1,0 +1,7 @@
+model,reordering,pi_source,accuracy,balanced_accuracy,macro_f1,weighted_f1,inference_ms_per_window,model_size_MB,num_parameters
+StateImg-RF,pi_star,old_pi_star,0.996032,0.996914,0.996273,0.996037,0.170036,4.466071,
+RawSeq-GRU,none,none,1.000000,1.000000,1.000000,1.000000,0.031953,0.111998,29252
+StateImg-CNN,none,none,0.936508,0.941520,0.936241,0.936711,0.064846,0.020820,5252
+StateImg-CNN-Pi,pi_star,old_pi_star,0.976190,0.973684,0.973652,0.976161,0.066157,0.020820,5252
+TSG-Net-Pi,pi_star,old_pi_star,0.992063,0.991228,0.992487,0.992041,0.342359,0.081783,21242
+TSG-Net,none,none,0.924603,0.929662,0.929167,0.925198,0.114998,0.021952,5562

@@ -1,0 +1,13 @@
+run_id,scenario_id,start_time_unix_ms,end_time_unix_ms,label,attack_type,attack_intensity,ue_count,traffic_profile,sampling_interval_ms,notes
+rebuild_run_001,veth_rebuild_normal_ping_only_001,1778578430737,1778578609737,normal,none,none,1,ping_only,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_002,veth_rebuild_normal_curl_http_low_002,1778578626902,1778578805902,normal,none,none,1,curl_http_low,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_003,veth_rebuild_normal_iperf3_low_003,1778578823053,1778579002053,normal,none,none,1,iperf3_low,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_004,veth_rebuild_pfcp_flood_low_004,1778579019206,1778579198206,abnormal,pfcp_flood,low,1,pfcp_like_udp_8805_pps_200,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_005,veth_rebuild_pfcp_flood_medium_005,1778579215352,1778579394352,abnormal,pfcp_flood,medium,1,pfcp_like_udp_8805_pps_500,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_006,veth_rebuild_pfcp_flood_high_006,1778579411501,1778579590501,abnormal,pfcp_flood,high,1,pfcp_like_udp_8805_pps_1000,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_007,veth_rebuild_registration_flood_low_007,1778579607652,1778579786653,abnormal,registration_flood,low,1,ueransim_restart_low,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_008,veth_rebuild_registration_flood_medium_008,1778579803802,1778579982802,abnormal,registration_flood,medium,1,ueransim_restart_medium,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_009,veth_rebuild_registration_flood_high_009,1778579999952,1778580178952,abnormal,registration_flood,high,1,ueransim_restart_high,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_010,veth_rebuild_deregistration_flood_low_010,1778580196121,1778580375121,abnormal,deregistration_flood,low,1,nr_cli_deregister_low,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_011,veth_rebuild_deregistration_flood_medium_011,1778580392270,1778580571270,abnormal,deregistration_flood,medium,1,nr_cli_deregister_medium,1000,real Docker compose down/up veth rebuild validation set
+rebuild_run_012,veth_rebuild_deregistration_flood_high_012,1778580588416,1778580767416,abnormal,deregistration_flood,high,1,nr_cli_deregister_high,1000,real Docker compose down/up veth rebuild validation set
