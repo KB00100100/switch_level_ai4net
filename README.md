@@ -1,10 +1,10 @@
-# Switch-Level Compact State Imaging for Cellular Core Dynamics
+# Switch-Level AI Perception via Compact State Imaging of Cellular Core Network Dynamics
 
 This repository contains the experiment artifact for the paper claim:
 
 > We provide about 530.4K labeled interface-time records collected from a real Open5GS testbed.
 
-The artifact includes only the data, scripts, and result files used by the paper experiments. It excludes local backups, unused robustness files, and manuscript build files.
+The artifact includes only the data, scripts, and result files used by the paper experiments. 
 
 ## 1. Repository Contents
 
